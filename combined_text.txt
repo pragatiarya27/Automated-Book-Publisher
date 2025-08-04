@@ -1,0 +1,14 @@
+import os
+
+# Step 1: Create the folder if it doesn't exist
+os.makedirs("combined_text", exist_ok=True)
+
+# Step 2: Define some sample content
+sample_text = """The sun sets over the horizon, painting the sky in shades of orange and purple.
+Birds fly home, and a cool breeze carries the scent of the sea."""
+
+# Step 3: Write to the file
+with open("combined_text/full_book.txt", "w", encoding="utf-8") as f:
+    f.write(sample_text)
+
+print("✅ full_book.txt created successfully with sample text.")
